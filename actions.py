@@ -4,7 +4,8 @@ import os, sys, urllib
 
 def browse_url():
 	driver = webdriver.Chrome()
-	driver.get("https://ifingerstudio.com/eduvalt/dashboard/")
+	url = input("Enter the url: ")
+	driver.get(url)
 
 	return driver
 
